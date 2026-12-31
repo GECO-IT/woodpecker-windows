@@ -29,7 +29,7 @@ repos:
       - id: markdownlint-cli2
         name: Check markdown (markdownlint-cli2)
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.18.0
+    rev: v2.20.0
     hooks:
       - id: hadolint
         name: Check Dockerfiles (hadolint)
